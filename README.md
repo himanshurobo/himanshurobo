@@ -1,72 +1,78 @@
-#  <a href="https://www.linkedin.com/in/himanshurobo" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/4/43/Linkedin-web-vt.png" alt="LinkedIn" width="28" /> </a> Hello, I'm Himanshu Srivastava! 👋 
+# Himanshu Srivastava
+### Senior AI/ML Leader & GenAI Architect | 14+ Years | US Patent Holder (`US-12671663-B2`) | M.Tech (IIT Guwahati)
 
-I'm a **Machine Learning and Deep Learning** expert with over 11+ years of experience, specializing in a diverse range of projects. Here’s a bit more about me:
+[![Portfolio](https://img.shields.io/badge/Portfolio-himanshurobo.github.io-0f172a?style=for-the-badge&logo=githubpages&logoColor=white)](https://himanshurobo.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-himanshurobo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/himanshurobo)
+[![Email](https://img.shields.io/badge/Email-himanshurobo%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:himanshurobo@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=himanshurobo&style=for-the-badge&color=0ea5e9)
 
-## 📊 Profile Overview
+> **Data Science Senior Manager at Accenture** with **14+ years of experience** bridging **Agentic AI, Generative AI, Deep Learning, and Computer Vision** with enterprise business strategy—leading cross-functional teams from discovery and architecture to scalable production delivery.
 
-### GitHub
+---
 
-&nbsp;![](https://komarev.com/ghpvc/?username=himanshurobo&color=brightgreen)
+## Executive Highlights
+
+- **Multi-Agent & Agentic AI Leadership:** Architect and deploy production-grade multi-agent systems featuring **orchestrator, supervisor, and utility agents** for dynamic enterprise workflow orchestration.
+- **Enterprise Multimodal RAG & GenAI:** Built advanced multimodal pipelines with **Azure AI Search** (extracting structured insights across videos, images, PDFs, PPTs, and spreadsheets) and enterprise conversational commerce solutions on **Azure & OpenAI**.
+- **Cloud-Scale Customer Analytics:** Designed and executed churn prediction, customer segmentation, dynamic tiering, and loyalty campaign platforms on **AWS**.
+- **Client & Engineering Ownership:** Lead account opportunity shaping, executive stakeholder walkthroughs, technical governance, and cross-functional engineering delivery.
+- **Granted US Patent:** [`US-12671663-B2`](https://patents.google.com/patent/US12671663B2) — *Conversational Commerce Optimization for AI-Based Virtual Assistants*.
+- **Honors & Awards:** **Above and Beyond Award** (Accenture) · **Innovation Pioneer Award** (Accenture) · **Best Employee Award** (Robosapiens India Pvt. Ltd.).
+
+---
+
+## Core Architecture & Tech Stack
+
+| Domain | Capabilities & Technologies |
+|---|---|
+| **Agentic AI & GenAI** | Multi-Agent Orchestration, LLMs, RAG, Multimodal Pipelines, Azure AI Search, OpenAI, Prompt & System Design |
+| **ML, NLP & Vision** | PyTorch, TensorFlow/Keras, CNN, YOLO, LSTM, NER (SpaCy), Semantic Segmentation (DeepLabV3), OpenCV |
+| **Cloud & Data** | Azure, AWS, Apache Spark, PostgreSQL, MongoDB, Neo4j, MemSQL, Vector Databases |
+| **Languages & Delivery** | Python, C/C++, Docker, Linux, GitHub Actions, Enterprise AI Governance |
+
+---
+
+## Selected Impact & Experience
+
+- **Accenture** — *Data Science Senior Manager / Manager* (`2021 – Present`, Gurugram)
+  - Lead multiple enterprise AI and Agentic AI engagements from opportunity shaping through governed production deployment.
+  - Built multi-agent orchestration frameworks, multimodal Azure AI Search pipelines, conversational commerce RAG platforms, and AWS customer analytics systems.
+- **Larsen & Toubro** — *Assistant Manager - Data Scientist* (`2020 – 2021`)
+  - Built real-time CNN physical-distancing models, pothole detection, and law-enforcement analytics.
+- **Gupshup** — *Lead Artificial Intelligence Engineer* (`2019`)
+  - Engineered production LSTM text-classification and NER keyword-extraction models.
+- **STYFI** — *Lead Architect - AI & Computer Vision Lead* (`2016 – 2019`)
+  - Architected reverse image search (*Snap & Search*), CNN apparel tagging, YOLO detection on Apache Spark, and FP-Growth look-creation engines.
+- **Earlier Roles:** *Home Craft Online*, *Tata Power SED*, *Paletly Designs*, *Robosapiens India* (`2011 – 2016`).
+
+---
+
+## Featured Repositories
+
+| Repository | Focus |
+|---|---|
+| [`interview-reviewer`](https://github.com/himanshurobo/interview-reviewer) | Cross-platform AI skill analyzing resumes vs. JDs, ATS scoring, gap analysis, and tailored interview prep |
+| [`pytorch-YOLOv4`](https://github.com/himanshurobo/pytorch-YOLOv4) | Real-time object detection with PyTorch, ONNX, and TensorRT |
+| [`semantic-segmentation`](https://github.com/himanshurobo/semantic-segmentation) | DeepLabV3 transfer learning for image segmentation |
+| [`ner-training`](https://github.com/himanshurobo/ner-training) | Custom Named Entity Recognition training pipeline with SpaCy |
+| [`datastructurecoding`](https://github.com/himanshurobo/datastructurecoding) | C++ implementations of core data structures and algorithms |
+
+---
+
+## Education & Credentials
+
+- **M.Tech., Signal Processing** — *Indian Institute of Technology (IIT), Guwahati* (`2012 – 2014`)
+- **B.Tech., Electronics & Communications Engineering** — *JSS Academy of Technical Education, Noida* (`2007 – 2011`)
+- **Certifications:** *Reinvention with Agentic AI*, *Generative AI with LLMs*, *AI-Powered Software & System Design*, *Deploying ML Models in Production*, *People Leadership Credential*, *Managing ML Projects*
+
+---
+
+## GitHub & StackOverflow Activity
+
 <p align="left">
-    <img src="https://github-readme-stats.vercel.app/api?username=himanshurobo&show_icons=true&locale=en" alt="himanshurobo" width="400" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=himanshurobo&layout=compact&hide_border=true&&langs_count=10&show_icons=true&theme=transparent" alt="himanshurobo languages" width="400" />
+  <img src="https://github-readme-stats.vercel.app/api?username=himanshurobo&show_icons=true&theme=tokyonight&hide_border=true" alt="Himanshu GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=himanshurobo&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
 </p>
-<p align="left"> <a href="https://github.com/himanshurobo/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=himanshurobo&theme=onedark&no-bg=true&no-frame=true&column=7" alt="himanshurobo" /></a> </p>
-
-
-### StackOver Flow
 <p align="left">
-  <img src="https://readme-components.vercel.app/api?component=stackoverflow&stackoverflowid=2001626" height ="200" width ="400"/>
-  <img  src ="https://github-readme-streak-stats.herokuapp.com/?&user=himanshurobo"  height ="200" width ="400"/>
+  <img src="https://readme-components.vercel.app/api?component=stackoverflow&stackoverflowid=2001626" alt="StackOverflow" height="165" />
 </p>
-
-
-
-
-## 🛠️ Skills and Expertise
-- **Programming Languages:** Python 🐍, C++ 💻, JavaScript 🌐
-- **Machine Learning & Deep Learning:** CNN 🧠, LSTM 🔄, GenAI 🤖, RAG 📚, OpenCV 📸
-- **Cloud Services:** Azure 🟦, AWS ☁️
-- **Data Technologies:** PostgreSQL 🗃️, MongoDB 🗄️, Neo4j 🔍, Memsql 🧮
-- **Tools:** Linux 🐧, Node.js ⚙️, Docker 🐳, Apache Spark 🔥
-
-## 📚 Key Projects
-
-### Conversational Commerce Chatbot (GenAI)
-- **Technologies**: Azure (Blob Storage, Pipelines, App Service), Python, PostgreSQL, OpenAI
-- **Description**: Developed a conversational commerce chatbot utilizing RAG architecture for improved content relevance and accuracy. Managed the project from concept through deployment, overseeing both technical and functional aspects.
-
-### Customer Analytics
-- **Technologies**: AWS, Python
-- **Description**: Directed comprehensive analytics projects involving reporting, model development, and customer segmentation. Created churn prediction models, strategic campaign management solutions, and customer network graphs for behavioral insights.
-
-### Machine Learning & Deep Learning
-- **Technologies**: Python, CNN, LSTM, Neo4j, MongoDB, Node.js, C++, OpenCV
-- **Description**:
-  - Developed apparel classification models and auto-tagging algorithms.
-  - Implemented personalized recommendation systems and reverse image search solutions.
-  - Built models for video analytics, physical distancing, pothole detection, and criminal profiling.
-
-### Real-Time Systems & Image Processing
-- **Technologies**: Python, C++, OpenCV, Linux
-- **Description**:
-  - Created real-time multiple object tracking systems and image recognition tools for fashion.
-  - Developed algorithms for background subtraction, object classification, and feature extraction.
-  - Led end-to-end development and deployment of image processing projects.
-
-### Research & Development
-- **Technologies**: C++, OpenCV, Python
-- **Description**:
-  - Researched and implemented backward-forward reasoning in object tracking and isolated word recognition using vector quantization.
-  - Designed algorithms for advanced image and speech processing tasks.
-
-## 💡 Additional Skills
-- Excellent problem-solving and analytical abilities.
-- Quick learner, adaptable to new technologies and tools.
-- Strong team player with effective communication skills.
-
-## 🌐 Connect with Me
-- [**GitHub**](https://github.com/himanshurobo)
-- [**LinkedIn**](https://www.linkedin.com/in/himanshurobo)
-
-Feel free to explore my repositories and connect with me!
