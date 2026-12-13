@@ -4,9 +4,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-himanshurobo.github.io-0f172a?style=for-the-badge&logo=githubpages&logoColor=white)](https://himanshurobo.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-himanshurobo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/himanshurobo)
 [![YouTube AI](https://img.shields.io/badge/YouTube-%40aiwithhimanshurobo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@aiwithhimanshurobo)
-[![YouTube](https://img.shields.io/badge/YouTube-%40himanshurobo-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@himanshurobo)
 [![Instagram AI](https://img.shields.io/badge/Instagram-%40aiwithhimanshurobo-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/aiwithhimanshurobo/)
-[![Instagram](https://img.shields.io/badge/Instagram-%40himanshurobo-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/himanshurobo/)
 [![Email](https://img.shields.io/badge/Email-himanshurobo%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:himanshurobo@gmail.com)
 ![Profile Views](https://komarev.com/ghpvc/?username=himanshurobo&style=for-the-badge&color=0ea5e9)
 
